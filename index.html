@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LearnLoft is a Student Learning Resource Platform with courses, video lessons, audio, study materials and tutorials.">
+  <title>Porfolio | Samir Acharya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============ HEADER + NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+
+      <a href="#top" class="brand" aria-label="LearnLoft home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>Samir Acharya's</strong>
+          <small>Student Learning Resource Platform</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#video">Video</a></li>
+          <li><a href="#audio">Audio</a></li>
+          <li><a href="#materials">Materials</a></li>
+          <li><a href="#tutorials">Tutorials</a></li>
+          <li><a href="#announcements">Announcements</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="layout">
+
+      <!-- ============ MAIN CONTENT ============ -->
+      <div class="content">
+
+        <!-- HERO -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-text">
+            <p class="eyebrow">Learn. Practise. Share.</p>
+            <h1 id="hero-title">Everything you need to study well, in one place.</h1>
+            <p class="lead">Courses, video lessons, audio revision, study materials and step-by-step tutorials, all written and chosen by tutors for students.</p>
+            <div class="hero-actions">
+              <a href="#courses" class="button">Browse courses</a>
+              <a href="#video" class="button button-outline">Watch a lesson</a>
+            </div>
+            <ul class="stats" aria-label="Platform at a glance">
+              <li><strong>5</strong><span>Courses</span></li>
+              <li><strong>40+</strong><span>Lessons</span></li>
+              <li><strong>12</strong><span>Study guides</span></li>
+            </ul>
+          </div>
+          <img class="hero-image" src="images/hero.svg" alt="Colourful stack of books beside a rising sun, representing growing knowledge">
+        </section>
+
+        <!-- SUBJECT CHIPS (flex-wrap) -->
+        <section class="subjects" aria-labelledby="subjects-title">
+          <h2 id="subjects-title">Browse by subject</h2>
+          <ul class="chips">
+            <li><a href="#courses">HTML</a></li>
+            <li><a href="#courses">CSS</a></li>
+            <li><a href="#courses">JavaScript</a></li>
+            <li><a href="#courses">PHP</a></li>
+            <li><a href="#courses">Databases</a></li>
+            <li><a href="#courses">UX &amp; Accessibility</a></li>
+            <li><a href="#materials">Cheat sheets</a></li>
+            <li><a href="#tutorials">Tutorials</a></li>
+          </ul>
+        </section>
+
+        <!-- COURSES (grid) -->
+        <section class="courses" id="courses" aria-labelledby="courses-title">
+          <h2 id="courses-title">Featured courses</h2>
+          <div class="course-grid">
+
+            <article class="card feature">
+              <img src="images/course-css.svg" alt="Abstract blocks arranged like a CSS grid layout">
+              <div class="card-body">
+                <p class="card-meta"><span>Intermediate</span>8 weeks</p>
+                <h3>CSS Layout with Flexbox &amp; Grid</h3>
+                <p>Build real page layouts: navigation bars, card galleries, sidebars and footers. You will practise <code>justify-content</code>, <code>align-items</code>, <code>grid-template-columns</code> and media queries on a project you can keep.</p>
+                <ul class="tags"><li>Flexbox</li><li>Grid</li><li>Responsive</li></ul>
+                <a href="#tutorials" class="card-link">View course</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/course-html.svg" alt="Browser window showing a simple web page layout">
+              <div class="card-body">
+                <p class="card-meta"><span>Beginner</span>6 weeks</p>
+                <h3>HTML Foundations</h3>
+                <p>Headings, lists, links, images and semantic page structure.</p>
+                <ul class="tags"><li>Semantic</li><li>Media</li></ul>
+                <a href="#materials" class="card-link">View course</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/course-js.svg" alt="Clock face with hands over geometric shapes, representing timing and events in JavaScript">
+              <div class="card-body">
+                <p class="card-meta"><span>Beginner</span>8 weeks</p>
+                <h3>JavaScript Essentials</h3>
+                <p>Variables, functions and events, then a small interactive tool.</p>
+                <ul class="tags"><li>Logic</li><li>DOM</li></ul>
+                <a href="#materials" class="card-link">View course</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/course-php.svg" alt="Purple oval containing the letters PHP">
+              <div class="card-body">
+                <p class="card-meta"><span>Intermediate</span>8 weeks</p>
+                <h3>PHP &amp; MySQL Basics</h3>
+                <p>Forms, sessions and a working database-backed web app.</p>
+                <ul class="tags"><li>Backend</li><li>SQL</li></ul>
+                <a href="#materials" class="card-link">View course</a>
+              </div>
+            </article>
+
+
+            <article class="card">
+              <img src="images/course-ux.svg" alt="Phone and desktop wireframes side by side">
+              <div class="card-body">
+                <p class="card-meta"><span>All levels</span>4 weeks</p>
+                <h3>UX &amp; Accessibility</h3>
+                <p>Design pages that work for everyone: contrast, focus and readable type.</p>
+                <ul class="tags"><li>WCAG</li><li>Design</li></ul>
+                <a href="#materials" class="card-link">View course</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- VIDEO -->
+        <section class="media-section" id="video" aria-labelledby="video-title">
+          <h2 id="video-title">Video lesson</h2>
+          <div class="media-row">
+
+            <figure class="media-figure">
+              <video controls preload="metadata" poster="images/video-poster.jpg" width="960" height="540">
+                <source src="media/css-box-model.mp4" type="video/mp4">
+                <source src="media/css-box-model.webm" type="video/webm">
+                <track kind="captions" src="media/css-box-model.vtt" srclang="en" label="English" default>
+                Your browser does not support the video element.
+                <a href="media/css-box-model.mp4">Download the lesson video</a>.
+              </video>
+              <figcaption>The CSS box model in 14 seconds: margin, border, padding and content, with captions.</figcaption>
+            </figure>
+
+            <div class="media-notes">
+              <h3>In this lesson</h3>
+              <ol>
+                <li>Margin: space outside the border</li>
+                <li>Border: the edge of the box</li>
+                <li>Padding: space inside the border</li>
+                <li>Content: your text and images</li>
+              </ol>
+              <p>Pause the video at each layer and compare it with the box in your browser's developer tools.</p>
+              <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model" class="card-link" target="_blank" rel="noopener">Read more on MDN</a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- AUDIO -->
+        <section class="media-section audio-section" id="audio" aria-labelledby="audio-title">
+          <h2 id="audio-title">Audio revision</h2>
+          <div class="audio-card">
+            <img src="images/course-ux.svg" alt="Colourful wireframe artwork used as the cover for the Focus Session audio track">
+            <figure>
+              <figcaption>
+                <strong>Focus Session</strong>
+                <span>30 seconds of calm study music to settle in before a revision block.</span>
+              </figcaption>
+              <audio controls preload="metadata">
+                <source src="media/study-focus.mp3" type="audio/mpeg">
+                <source src="media/study-focus.ogg" type="audio/ogg">
+                Your browser does not support the audio element.
+                <a href="media/study-focus.mp3">Download the audio</a>.
+              </audio>
+            </figure>
+          </div>
+          <ul class="tip-list">
+            <li>Study for 25 minutes, then rest for 5.</li>
+            <li>Put your phone face down while the track plays.</li>
+            <li>Write down one question before you start.</li>
+          </ul>
+        </section>
+
+        <!-- MATERIALS -->
+        <section class="materials" id="materials" aria-labelledby="materials-title">
+          <h2 id="materials-title">Study materials</h2>
+          <div class="resource-grid">
+
+            <article class="resource">
+              <p class="badge">Reference</p>
+              <h3>MDN Web Docs</h3>
+              <p>The most trusted reference for HTML, CSS and JavaScript.</p>
+              <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">Open MDN</a>
+            </article>
+
+            <article class="resource">
+              <p class="badge">Tutorial</p>
+              <h3>W3Schools CSS</h3>
+              <p>Short examples you can edit and run in the browser.</p>
+              <a href="https://www.w3schools.com/css" target="_blank" rel="noopener">Open W3Schools</a>
+            </article>
+
+            <article class="resource">
+              <p class="badge badge-game">Game</p>
+              <h3>Flexbox Froggy</h3>
+              <p>Learn Flexbox by guiding a frog to its lily pad.</p>
+              <a href="https://flexboxfroggy.com" target="_blank" rel="noopener">Play now</a>
+            </article>
+
+            <article class="resource">
+              <p class="badge badge-game">Game</p>
+              <h3>CSS Grid Garden</h3>
+              <p>Water your carrots by writing Grid rules, 28 levels.</p>
+              <a href="https://cssgridgarden.com" target="_blank" rel="noopener">Play now</a>
+            </article>
+
+            <article class="resource resource-wide">
+              <p class="badge">Course</p>
+              <h3>web.dev Learn</h3>
+              <p>Free, structured courses from the Chrome team on responsive design, accessibility, forms and performance.</p>
+              <ul class="tags"><li>Responsive</li><li>Accessibility</li><li>Performance</li></ul>
+              <a href="https://web.dev/learn" target="_blank" rel="noopener">Open web.dev</a>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- TUTORIALS -->
+        <section class="tutorials" id="tutorials" aria-labelledby="tutorials-title">
+          <h2 id="tutorials-title">Tutorials &amp; learning path</h2>
+
+          <figure class="roadmap">
+            <img src="images/roadmap.svg" alt="Five rising steps in different colours showing a learning path from HTML to databases">
+            <figcaption>Suggested path: HTML, then CSS, JavaScript, PHP and finally databases.</figcaption>
+          </figure>
+
+          <div class="tutorial-list">
+
+            <article class="tutorial">
+              <h3>Build a responsive navigation bar</h3>
+              <ol>
+                <li>Wrap your links in a <code>nav</code> and a list.</li>
+                <li>Use <code>display: flex</code> on the list.</li>
+                <li>Add <code>gap</code> and <code>flex-wrap: wrap</code>.</li>
+                <li>Switch to <code>flex-direction: column</code> on phones.</li>
+              </ol>
+            </article>
+
+            <article class="tutorial">
+              <h3>Make a three-column card grid</h3>
+              <ol>
+                <li>Set <code>display: grid</code> on the card container.</li>
+                <li>Add <code>grid-template-columns: repeat(3, 1fr)</code>.</li>
+                <li>Space the cards with <code>gap</code>.</li>
+                <li>Let the first card <code>span 2</code> columns.</li>
+              </ol>
+            </article>
+
+            <article class="tutorial">
+              <h3>Test on every screen size</h3>
+              <ol>
+                <li>Open developer tools and choose responsive mode.</li>
+                <li>Check 375px, 768px and 1200px widths.</li>
+                <li>Confirm there is no sideways scrolling.</li>
+                <li>Fix the first thing that breaks, then repeat.</li>
+              </ol>
+            </article>
+
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ============ SIDEBAR ============ -->
+      <aside class="sidebar" id="announcements" aria-label="Announcements and quick information">
+
+        <section class="widget">
+          <h2>Announcements</h2>
+          <ul class="news">
+            <li>
+              <time datetime="2026-12-08">8 Dec</time>
+              <p>Week 2 workshop opens: JavaScript basics.</p>
+            </li>
+            <li>
+              <time datetime="2026-12-12">12 Dec</time>
+              <p>New study guide added: CSS Grid cheat sheet.</p>
+            </li>
+            <li>
+              <time datetime="2026-12-19">19 Dec</time>
+              <p>Library extended hours during revision week.</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h2>Key dates</h2>
+          <dl class="meta-list">
+            <dt>Workshop submission</dt>
+            <dd>Friday, 5 pm</dd>
+            <dt>Tutorial check-in</dt>
+            <dd>Every Tuesday</dd>
+            <dt>Term length</dt>
+            <dd>Twelve weeks</dd>
+          </dl>
+        </section>
+
+        <section class="widget">
+          <h2>Your tutors</h2>
+          <ul class="tutors">
+            <li>
+              <figure>
+                <img src="images/tutor-1.svg" alt="Illustrated portrait of tutor Anita Rai">
+                <figcaption><strong>Anita Rai</strong>HTML &amp; CSS</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="images/tutor-2.svg" alt="Illustrated portrait of tutor Bikash Thapa">
+                <figcaption><strong>Bikash Thapa</strong>JavaScript</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="images/tutor-3.svg" alt="Illustrated portrait of tutor Mina Shrestha">
+                <figcaption><strong>Mina Shrestha</strong>PHP &amp; SQL</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </section>
+
+        <section class="widget widget-accent">
+          <h2>Study tip</h2>
+          <p>Type the code yourself instead of copying it. Your fingers remember what your eyes skim past.</p>
+        </section>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <p class="footer-title">LearnLoft</p>
+        <p>A Student Learning Resource Platform built for 5CS045 Full Stack Web Development, Week 1 Workshop.</p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#video">Video lesson</a></li>
+          <li><a href="#audio">Audio revision</a></li>
+          <li><a href="#tutorials">Tutorials</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+          <li><a href="https://www.w3schools.com/css" target="_blank" rel="noopener">W3Schools CSS</a></li>
+          <li><a href="https://web.dev/learn" target="_blank" rel="noopener">web.dev Learn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li>Kathmandu, Nepal</li>
+          <li><a href="mailto:hello@learnloft.example">hello@learnloft.example</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <p class="copyright"><small>&copy; 2026 LearnLoft. HTML and CSS only.</small></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.500
+Every element on a page is a box. Let's open one up.
+
+00:00:03.600 --> 00:00:06.000
+First, the margin: space outside the border.
+
+00:00:06.100 --> 00:00:08.600
+Next, the border, which is the edge of the box.
+
+00:00:08.700 --> 00:00:11.200
+Then padding, the space between border and content.
+
+00:00:11.300 --> 00:00:14.000
+And at the centre, your content: text, images, anything.
